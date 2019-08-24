@@ -1,0 +1,84 @@
+                                      Software Installation
+
+1. Github Desktop
+   
+   The following link can be used to install the github desktop version. 
+   https://desktop.github.com/
+   The screenshots show the main page opened in a github desktop and the repository cloning page.
+   !https://user-images.githubusercontent.com/44099157/63631742-2defef00-c5f1-11e9-921d-3624217f9051.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631741-2defef00-c5f1-11e9-90dc-c728a00cfc6e.PNG!
+
+2. Github Shell
+   
+   The following link can be used to install the github shell.
+   https://git-scm.com/downloads.
+   The following screenshots shows the windows which will appear during the installation as well as the window which will 
+   appear after the installation is completed.
+   
+   !https://user-images.githubusercontent.com/44099157/63631745-2e888580-c5f1-11e9-8cd2-e7ed5c19e7af.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631743-2defef00-c5f1-11e9-8b00-140d84c06ada.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631744-2e888580-c5f1-11e9-8bd1-6570a18bcd61.PNG!
+
+3. Zenhub
+   
+   To download Zenhub plug-in go to the following link.
+   https://www.zenhub.io/
+   The following screenshots shows the icon which will appear after activating the zenhub extension in chrome.
+   
+   !https://user-images.githubusercontent.com/44099157/63631757-2fb9b280-c5f1-11e9-81be-3e32157e2e95.PNG!
+
+4. Webstorm
+   
+   Web Storm is an IDE which can be downloaded from the following link.
+   https://www.jetbrains.com/webstorm/download/#section=windows
+   The following screenshots shows the windows which will appear during the installation as well as the windows which will 
+   appear after the installation of Webstorm.
+   
+   !https://user-images.githubusercontent.com/44099157/63631756-2f211c00-c5f1-11e9-9374-3c8fc01648ff.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631754-2f211c00-c5f1-11e9-8312-b1d37a6c1d53.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631755-2f211c00-c5f1-11e9-8dac-20b9134afeec.PNG!
+
+5. Creatly Account
+   
+   In order to make a creatly account you can go to the following link. You can either sign up by an email or via gmail.  
+   The link is https://creately.com/
+   The following screenshot shows the window which will appear after signing in the creatly account.
+   
+   !https://user-images.githubusercontent.com/44099157/63631740-2defef00-c5f1-11e9-8d4d-4a42c9c2ff28.PNG!
+
+6. Brackets
+   
+   To download brackets go this link. http://brackets.io/.
+   The following screenshot shows the installation window. 
+   
+   !https://user-images.githubusercontent.com/44099157/63631761-2fb9b280-c5f1-11e9-893c-16b159a452f2.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631760-2fb9b280-c5f1-11e9-9e06-4ca532af2df0.PNG!
+
+7. Brackets Extensions
+   
+   In order to install the extensions go to the file tab and choose extension manager. Then search for the extension you 
+   want to add and install.
+   Some of the examples of adding extensions are given below.
+   
+   !https://user-images.githubusercontent.com/44099157/63631758-2fb9b280-c5f1-11e9-983a-04d0398a9374.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631759-2fb9b280-c5f1-11e9-8ad0-dc10259e4141.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631760-2fb9b280-c5f1-11e9-9e06-4ca532af2df0.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631753-2f211c00-c5f1-11e9-8afe-948c0d32330c.PNG!
+
+8. Nodejs
+
+   To download Nodejs you can go to this link. https://nodejs.org/en/
+   The following screenshot shows the which will appear during the installation as well as the npm console window.
+   
+   !https://user-images.githubusercontent.com/44099157/63631749-2e888580-c5f1-11e9-86ce-eecbdc282fbb.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631748-2e888580-c5f1-11e9-829c-31974621afee.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631752-2f211c00-c5f1-11e9-9e4b-6f3c41c81635.PNG!
+   !https://user-images.githubusercontent.com/44099157/63631750-2e888580-c5f1-11e9-96d6-75357a47da1c.PNG!
+
+   
+
+
+
+
+   
+   
