@@ -13,3 +13,9 @@ Search Results
 Please Follow the link below for complete working of the application
 
 https://www.youtube.com/watch?v=o-U5klgzN4A&feature=youtu.be
+
+Contributions
+* Awais Ahmad Khan
+  Making of Single Page Angular Modules and Authentications
+* Shah Rukh Khan
+  Integration of APIs
